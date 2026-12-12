@@ -1,35 +1,36 @@
 function Hero() {
   return (
     <section
-      id="home"
-      className="max-w-5xl mx-auto px-6 py-24 md:py-32 flex flex-col items-start"
+      id="top"
+      className="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center flex flex-col items-center"
     >
-      <p className="text-xs uppercase tracking-[0.2em] text-[#B87D6B] font-medium mb-4">
-        IT Student • Frontend & UI Enthusiast
-      </p>
+      <span className="px-3.5 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-600 dark:bg-indigo-950/60 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900">
+        IT Student • Frontend & UI/UX
+      </span>
 
-      <h1 className="text-4xl sm:text-5xl md:text-6xl font-semibold leading-tight text-[#1C1B1A] dark:text-[#F3EFEA] max-w-3xl">
+      <h1 className="mt-6 text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
         Princess Mae Salud
       </h1>
 
-      <p className="mt-6 text-base sm:text-lg text-[#5C5752] dark:text-[#B5AEA6] max-w-2xl leading-relaxed">
-        Bridging technology and human connection—crafting responsive web
-        interfaces, thoughtful mobile layouts, and clear digital experiences
+      <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
+        Building responsive web interfaces and user-friendly mobile layouts
         shaped by a background in the performing arts.
       </p>
 
-      <div className="mt-10 flex flex-wrap gap-4">
+      <div className="mt-8 flex flex-wrap justify-center gap-3">
         <a
           href="#projects"
-          className="px-6 py-3 rounded-full bg-[#B87D6B] text-white text-sm font-medium hover:bg-[#A36A58] transition-colors"
+          className="px-5 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition-colors"
         >
-          View Projects
+          Explore Projects
         </a>
         <a
-          href="#contact"
-          className="px-6 py-3 rounded-full border border-[#D8CFC4] dark:border-[#33302D] text-sm font-medium hover:border-[#B87D6B] transition-colors"
+          href="https://github.com/saludprincess808-beep"
+          target="_blank"
+          rel="noreferrer"
+          className="px-5 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-indigo-500 text-sm font-medium transition-colors"
         >
-          Get in Touch
+          GitHub
         </a>
       </div>
     </section>

@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'DM Sans', sans-serif;
 }
 
-h1, h2, .font-serif-elegant {
-  font-family: 'Playfair Display', serif;
+h1, h2, h3, .font-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
