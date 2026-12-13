@@ -1,20 +1,25 @@
 function Navbar({ darkMode, setDarkMode }) {
   return (
-    <header className="sticky top-0 z-40 bg-[#F8FAFC]/85 dark:bg-[#0B0F19]/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
-      <div className="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header className="sticky top-0 z-40 bg-[#FAFAFB]/80 dark:bg-[#0D0D10]/80 backdrop-blur-md border-b border-zinc-200/70 dark:border-zinc-800/80">
+      <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
         <a
           href="#top"
-          className="font-heading text-base font-bold tracking-tight text-slate-900 dark:text-white"
+          className="flex items-center gap-2.5 group"
         >
-          PMS<span className="text-indigo-600 dark:text-indigo-400">.</span>
+          <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-rose-500 to-amber-500 text-white font-bold text-xs flex items-center justify-center shadow-sm">
+            PS
+          </span>
+          <span className="font-semibold text-sm tracking-tight text-zinc-900 dark:text-zinc-100">
+            Princess Mae Salud
+          </span>
         </a>
 
         <button
           onClick={() => setDarkMode(!darkMode)}
           aria-label="Toggle Dark or Light Mode"
-          className="px-3.5 py-1.5 text-xs font-medium rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-indigo-500 dark:hover:border-indigo-400 transition-colors"
+          className="px-3.5 py-1.5 text-xs font-medium rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:border-rose-400 dark:hover:border-rose-500 transition-all shadow-sm"
         >
-          {darkMode ? "Light Mode" : "Dark Mode"}
+          {darkMode ? "☀ Light Mode" : "☾ Dark Mode"}
         </button>
       </div>
     </header>

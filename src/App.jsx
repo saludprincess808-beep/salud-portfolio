@@ -23,7 +23,7 @@ function App() {
   }, [darkMode]);
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-dot-grid">
       <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
       <main className="flex-grow">
         <Hero />

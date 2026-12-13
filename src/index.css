@@ -3,9 +3,19 @@
 @tailwind utilities;
 
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-h1, h2, h3, .font-heading {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+.font-editorial {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-dot-grid {
+  background-image: radial-gradient(#27272a 1px, transparent 1px);
+  background-size: 24px 24px;
 }
