@@ -34,7 +34,7 @@ function Hero() {
             View 8 Projects ↓
           </a>
           <a
-            href="https://github.com/aerazh"
+            href="https://github.com/saludprincess808-beep"
             target="_blank"
             rel="noreferrer"
             className="px-5 py-2.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:border-rose-400 text-sm font-medium transition-colors"

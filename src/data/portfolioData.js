@@ -37,7 +37,7 @@ export const projectsData = [
     ],
     tech: ["HTML5", "Inline CSS", "UI Layout"],
     image: "./projects/proj1.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 2,
@@ -54,7 +54,7 @@ export const projectsData = [
     ],
     tech: ["HTML5", "CSS3", "Flexbox", "Box Model"],
     image: "./projects/proj2.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 3,
@@ -71,7 +71,7 @@ export const projectsData = [
     ],
     tech: ["HTML5", "CSS Grid", "Responsive Design"],
     image: "./projects/proj3.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 4,
@@ -88,7 +88,7 @@ export const projectsData = [
     ],
     tech: ["Canva", "UI/UX Prototyping", "Usability Testing"],
     image: "./projects/proj4.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 5,
@@ -105,7 +105,7 @@ export const projectsData = [
     ],
     tech: ["HTML5", "Bootstrap 5", "CSS3"],
     image: "./projects/proj5.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 6,
@@ -122,7 +122,7 @@ export const projectsData = [
     ],
     tech: ["Vanilla JavaScript", "ES6+", "HTML5", "CSS3"],
     image: "./projects/proj6.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 7,
@@ -139,7 +139,7 @@ export const projectsData = [
     ],
     tech: ["React", "Vite", "Tailwind CSS", "JavaScript"],
     image: "./projects/proj7.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
   {
     id: 8,
@@ -156,6 +156,6 @@ export const projectsData = [
     ],
     tech: ["OutSystems", "Low-Code", "Role-Based Access", "Database"],
     image: "./projects/proj8.png",
-    githubUrl: "https://github.com/aerazh",
+    githubUrl: "https://github.com/saludprincess808-beep",
   },
 ];

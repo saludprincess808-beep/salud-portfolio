@@ -22,7 +22,7 @@ function Footer() {
             Send an Email
           </a>
           <a
-            href="https://github.com/aerazh"
+            href="https://github.com/saludprincess808-beep"
             target="_blank"
             rel="noreferrer"
             className="px-5 py-2.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-xs font-semibold hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors"
@@ -33,7 +33,7 @@ function Footer() {
       </div>
 
       <p className="mt-6 text-center text-xs text-zinc-400">
-        © {new Date().getFullYear()} Princess Mae Salud. Designed & built with React + Vite and Tailwind CSS.
+        © {new Date().getFullYear()} Princess Mae Salud.
       </p>
     </footer>
   );
